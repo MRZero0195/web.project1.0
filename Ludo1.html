@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ludo Board</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f0f0f0;
+        }
+        .ludo-board {
+            display: grid;
+            grid-template-columns: repeat(15, 40px);
+            grid-template-rows: repeat(15, 40px);
+            gap: 2px;
+            background-color: #fff;
+            border: 5px solid #000;
+        }
+        .cell {
+            width: 40px;
+            height: 40px;
+            box-sizing: border-box;
+        }
+        .home {
+            background-color: lightgray;
+        }
+        .red {
+            background-color: red;
+        }
+        .green {
+            background-color: green;
+        }
+        .yellow {
+            background-color: yellow;
+        }
+        .blue {
+            background-color: blue;
+        }
+        .path {
+            background-color: white;
+        }
+        .safe-zone {
+            background-color: lightblue;
+        }
+        .center {
+            background-color: lightgray;
+            grid-column: 7 / span 3;
+            grid-row: 7 / span 3;
+        }
+    </style>
+</head>
+<body>
+    <div class="ludo-board">
+        <!-- Red Home -->
+        <div class="cell red home" style="grid-column: 1 / span 6; grid-row: 1 / span 6;"></div>
+        <!-- Green Home -->
+        <div class="cell green
+    home" style="grid-column: 10 / span 6; grid-row: 1 / span 6;"></div>
+        <!-- Yellow Home -->
+        <div class="cell yellow home" style="grid-column: 1 / span 6; grid-row: 10 / span 6;"></div>
+        <!-- Blue Home -->
+        <div class="cell blue home" style="grid-column: 10 / span 6; grid-row: 10 / span 6;"></div>
+
+        <!-- Center Area -->
+        <div class="cell center"></div>
+
+        <!-- Path Cells -->
+        <!-- Red Path -->
+        <div class="cell path" style="grid-column: 7; grid-row: 1 / span 6;"></div>
+        <div class="cell path" style="grid-column: 8; grid-row: 1 / span 6;"></div>
+        <div class="cell path" style="grid-column: 9; grid-row: 1 / span 6;"></div>
+        <div class="cell path" style="grid-column: 10; grid-row: 7;"></div>
+        <div class="cell path" style="grid-column: 10; grid-row: 8;"></div>
+        <div class="cell path" style="grid-column: 10; grid-row: 9;"></div>
+
+        <!-- Green Path -->
+        <div class="cell path" style="grid-column: 10 / span 6; grid-row: 7;"></div>
+        <div class="cell path" style="grid-column: 10 / span 6; grid-row: 8;"></div>
+        <div class="cell path" style="grid-column: 10 / span 6; grid-row: 9;"></div>
+        <div class="cell path" style="grid-column: 9; grid-row: 10;"></div>
+        <div class="cell path" style="grid-column: 8; grid-row: 10;"></div>
+        <div class="cell path" style="grid-column: 7; grid-row: 10;"></div>
+
+        <!-- Yellow Path -->
+        <div class="cell path" style="grid-column: 7; grid-row: 10 / span 6;"></div>
+        <div class="cell path" style="grid-column: 8; grid-row: 10 / span 6;"></div>
+        <div class="cell path" style="grid-column: 9; grid-row: 10 / span 6;"></div>
+        <div class="cell path" style="grid-column: 6; grid-row: 9;"></div>
+        <div class="cell path" style="grid-column: 6; grid-row: 8;"></div>
+        <div class="cell path" style="grid-column: 6; grid-row: 7;"></div>  
+        <!-- Blue Path -->
+        <div class="cell path" style="grid-column: 1 / span 6; grid-row: 7;"></div>
+        <div class="cell path" style="grid-column: 1 / span 6; grid-row: 8;"></div>
+        <div class="cell path" style="grid-column: 1 / span 6; grid-row: 9;"></div>     
+        <div class="cell path" style="grid-column: 6; grid-row: 6;"></div>
+        <div class="cell path" style="grid-column: 6; grid-row: 7;"></div>
+        <div class="cell path" style="grid-column: 6; grid-row: 8;"></div>
+    </div>
+</body> 
+</html>
